@@ -1,0 +1,472 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gesseiro Cheio de Clientes — Seu cliente está na internet</title>
+<meta name="description" content="Passo a passo para o gesseiro ser encontrado no Google, Instagram e WhatsApp e fechar mais obras.">
+<style>
+:root{--ink:#12151c;--ink2:#1c212c;--gold:#f6b800;--gold2:#ffd54a;--cream:#faf7ef;--gray:#5b6270;--line:#e6e1d3;--green:#17a05d;--red:#d64545;--blue:#1a54a8;--wa:#25d366}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI",system-ui,sans-serif;color:#222733;background:#fff;line-height:1.6;font-size:17px;-webkit-text-size-adjust:100%}
+h1,h2,h3{font-family:"Bahnschrift","Segoe UI",system-ui,sans-serif;line-height:1.12;margin:0;color:var(--ink)}
+img{max-width:100%;display:block}
+.wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+section{padding:68px 0}
+h2{font-size:clamp(1.7rem,4.2vw,2.5rem);margin-bottom:14px}
+.kick{display:inline-block;font-family:"Bahnschrift",sans-serif;letter-spacing:.16em;text-transform:uppercase;font-size:.78rem;color:#9a7300;font-weight:700;margin-bottom:10px}
+.lead{color:var(--gray);font-size:1.12rem;max-width:760px}
+.center{text-align:center}.center .lead{margin-left:auto;margin-right:auto}
+.cream{background:var(--cream)}
+.dark{background:var(--ink);color:#e6e9f0}.dark h2,.dark h3{color:#fff}.dark .lead{color:#b9bfcc}.dark .kick{color:var(--gold)}
+.btn{display:inline-block;background:var(--gold);color:var(--ink);font-weight:800;font-family:"Bahnschrift","Segoe UI",sans-serif;font-size:1.1rem;padding:18px 34px;border-radius:14px;text-decoration:none;box-shadow:0 8px 0 #b78a00;transition:.15s;text-align:center;border:0;cursor:pointer}
+.btn:hover{transform:translateY(3px);box-shadow:0 5px 0 #b78a00}
+.btn.pulse{animation:pulse 2.2s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 8px 0 #b78a00,0 0 0 0 rgba(246,184,0,.5)}50%{box-shadow:0 8px 0 #b78a00,0 0 0 14px rgba(246,184,0,0)}}
+.topbar{background:var(--gold);color:var(--ink);text-align:center;font-weight:700;font-size:.92rem;padding:9px 14px;font-family:"Bahnschrift","Segoe UI",sans-serif}
+/* HERO */
+.hero{background:var(--ink);color:#fff;position:relative;overflow:hidden;padding:46px 0 70px}
+.hero:before{content:"";position:absolute;left:-200px;bottom:-240px;width:560px;height:560px;border-radius:50%;background:#1d2330}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:center}
+.tag{display:inline-block;border:1px solid var(--gold);color:var(--gold);padding:6px 14px;border-radius:30px;font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;font-family:"Bahnschrift",sans-serif}
+.hero h1{color:#fff;font-size:clamp(2rem,4.6vw,3.2rem);margin:16px 0}
+.hero h1 span{color:var(--gold)}
+.hero p{color:#cfd4df;font-size:1.13rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:20px;font-size:.88rem;color:#aab1c2}
+.chips span:before{content:"✓ ";color:var(--gold);font-weight:800}
+.photo{position:relative}
+.photo>img{width:100%;height:auto;border-radius:20px;box-shadow:0 30px 60px rgba(0,0,0,.55);border:4px solid var(--gold)}
+.notif{position:absolute;left:-18px;bottom:-24px;max-width:290px;background:#fff;color:#222;border-radius:14px;padding:11px 14px;box-shadow:0 14px 30px rgba(0,0,0,.4);font-size:.84rem;line-height:1.35;animation:float 3.5s ease-in-out infinite}
+.notif b{display:flex;align-items:center;gap:6px;color:#128c4a;font-size:.78rem;margin-bottom:2px}
+.notif i{width:9px;height:9px;border-radius:50%;background:var(--wa);display:inline-block}
+.notif small{display:block;color:#8a8f9c;font-size:.68rem;margin-top:3px}
+.notif.n2{left:auto;right:-10px;bottom:auto;top:20px;max-width:230px;animation-delay:1.2s}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+/* BARRA DE NUMEROS */
+.strip{background:var(--gold);padding:22px 0}
+.strip .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;text-align:center}
+.strip b{display:block;font-family:"Bahnschrift",sans-serif;font-size:1.25rem;color:var(--ink)}
+.strip span{font-size:.9rem;color:#3a3200}
+/* TESTE */
+.test{background:var(--ink2);border:2px dashed var(--gold);border-radius:22px;padding:30px;margin-top:26px;text-align:center}
+.test input{font:inherit;padding:15px 18px;border-radius:12px;border:0;width:min(340px,100%);margin:6px 6px 12px}
+.test p{color:#b9bfcc;margin:6px 0}
+/* COMPARACAO */
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:34px}
+.side{border-radius:22px;padding:22px;position:relative;overflow:hidden}
+.side.bad{background:#eceae4;border:2px solid #d3cfc2}
+.side.good{background:#fff;border:3px solid var(--green);box-shadow:0 16px 40px rgba(23,160,93,.18)}
+.side h3{font-size:1.35rem;margin-bottom:4px}
+.side .sub{font-size:.92rem;color:var(--gray);margin-bottom:14px}
+.side .pic{height:210px;border-radius:14px;overflow:hidden;margin-bottom:14px;position:relative}
+.side .pic img{width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.bad .pic img{filter:grayscale(1) brightness(.8)}
+.stamp{position:absolute;top:12px;right:12px;font-family:"Bahnschrift",sans-serif;font-weight:700;font-size:.8rem;padding:5px 10px;border-radius:8px;color:#fff}
+.bad .stamp{background:#6b7080}.good .stamp{background:var(--green)}
+.msgs{min-height:150px;margin:8px 0 14px}
+.empty{height:150px;border:2px dashed #bdb9aa;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#8a8672;font-size:.9rem;text-align:center;padding:10px}
+.bub{background:#e7ffdb;border-radius:4px 12px 12px 12px;padding:8px 12px;margin:6px 0;font-size:.84rem;line-height:1.35;box-shadow:0 1px 2px rgba(0,0,0,.12);max-width:92%}
+.bub small{display:block;color:#6a8f59;font-weight:700}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin:10px 0}
+.cal i{aspect-ratio:2/1;border-radius:6px;background:#dcd8cb}
+.good .cal i.f{background:var(--green)}.bad .cal i.f{background:#8c8a80}
+.list{list-style:none;padding:0;margin:12px 0 0;font-size:.93rem}
+.list li{padding:5px 0 5px 26px;position:relative}
+.bad .list li:before{content:"✕";position:absolute;left:0;color:var(--red);font-weight:800}
+.good .list li:before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:800}
+.big-claim{background:var(--ink);color:#fff;border-radius:18px;padding:22px 26px;margin-top:26px;text-align:center;font-family:"Bahnschrift",sans-serif;font-size:clamp(1.2rem,2.8vw,1.7rem);line-height:1.25}
+.big-claim span{color:var(--gold)}
+.fine{font-size:.78rem;color:#8a8f9c;margin-top:10px}
+/* GRID/CARDS */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:30px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px}
+.card .ic{font-size:1.9rem;margin-bottom:6px}
+.card h3{font-size:1.2rem;margin-bottom:6px}
+.card p{margin:0;color:var(--gray);font-size:.98rem}
+.dark .card{background:var(--ink2);border-color:#2c3345}.dark .card p{color:#b9bfcc}
+/* SIMULADOR */
+.sim{display:grid;grid-template-columns:1.1fr .9fr;gap:26px;margin-top:30px;align-items:stretch}
+.inputs{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px}
+.inputs label{display:block;font-weight:700;color:var(--ink);margin:14px 0 4px;font-size:.98rem}
+.inputs label span{float:right;color:#9a7300}
+input[type=range]{width:100%;accent-color:var(--gold)}
+.inputs input[type=number]{font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:10px;width:100%}
+.out{background:var(--ink);color:#fff;border-radius:20px;padding:26px;display:flex;flex-direction:column;justify-content:center}
+.out small{color:#9aa1b2}
+.out .v{font-family:"Bahnschrift",sans-serif;font-size:2.4rem;color:var(--gold);line-height:1.1;margin:2px 0 14px}
+.out .v.s{font-size:1.5rem;color:#fff}
+/* OBJECOES */
+.obj{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:16px;margin-top:30px}
+.o{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.o .q{background:#fde9e9;color:#a02c2c;font-weight:700;padding:12px 18px;font-size:.98rem}
+.o .q:before{content:"“";font-size:1.4rem;margin-right:2px}
+.o .a{padding:14px 18px;font-size:.96rem;color:#3a4150}
+.o .a b{color:var(--green)}
+/* FOTO TRAB */
+.split{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:center}
+.split .img img{border-radius:20px;box-shadow:0 22px 50px rgba(0,0,0,.25);width:100%;max-height:520px;object-fit:cover}
+.pain{list-style:none;padding:0;margin:16px 0}
+.pain li{padding:9px 0 9px 34px;position:relative;border-bottom:1px solid var(--line)}
+.pain li:before{content:"✕";position:absolute;left:0;top:9px;width:22px;height:22px;border-radius:50%;background:#fde9e9;color:var(--red);font-size:.8rem;display:flex;align-items:center;justify-content:center;font-weight:800}
+/* PASSOS */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:30px}
+.st{background:#fff;border-radius:18px;padding:22px;border-top:6px solid var(--gold);border:1px solid var(--line);border-top:6px solid var(--gold)}
+.st b{font-family:"Bahnschrift",sans-serif;font-size:.8rem;letter-spacing:.14em;color:#9a7300}
+.st h3{font-size:1.15rem;margin:4px 0 6px}.st p{margin:0;font-size:.95rem;color:var(--gray)}
+/* MODULOS */
+.mods{counter-reset:m;list-style:none;padding:0;margin:30px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:12px}
+.mods li{counter-increment:m;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px 14px 62px;position:relative}
+.mods li:before{content:counter(m,decimal-leading-zero);position:absolute;left:16px;top:12px;font-family:"Bahnschrift",sans-serif;font-size:1.5rem;font-weight:700;color:var(--gold)}
+.mods b{display:block;color:var(--ink)}.mods span{font-size:.92rem;color:var(--gray)}
+/* PRECO */
+.price{max-width:540px;margin:30px auto 0;background:#fff;color:var(--ink);border-radius:24px;padding:36px 28px;text-align:center;border:4px solid var(--gold);box-shadow:0 30px 70px rgba(0,0,0,.35)}
+.price .old{text-decoration:line-through;color:#8a8f9c}
+.price .big{font-family:"Bahnschrift",sans-serif;font-size:4.4rem;font-weight:700;line-height:1;margin:6px 0}
+.price .per{display:inline-block;background:#fff6d6;border:1px solid #f1d56a;border-radius:30px;padding:4px 14px;font-size:.88rem;margin:4px 0 6px}
+.price ul{text-align:left;list-style:none;padding:0;margin:18px 0 24px}
+.price li{padding:6px 0 6px 28px;position:relative;font-size:.98rem}
+.price li:before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:800}
+.price .btn{display:block}
+.secure{font-size:.82rem;color:var(--gray);margin-top:12px}
+.guar{display:flex;gap:20px;align-items:center;background:#e8f7ef;border:1px solid #b5e3cb;border-radius:18px;padding:22px;color:#222}
+.guar .sel{font-size:3.2rem}
+.cmp{width:100%;border-collapse:collapse;margin-top:26px;font-size:.96rem;background:#fff;border-radius:16px;overflow:hidden}
+.cmp th{background:var(--ink);color:#fff;padding:12px;text-align:left;font-family:"Bahnschrift",sans-serif}
+.cmp td{padding:12px;border-bottom:1px solid var(--line);vertical-align:top}
+.cmp td:first-child{font-weight:700;color:var(--ink)}
+.cmp .no{color:var(--red)}.cmp .yes{color:var(--green);font-weight:700}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:26px}
+.yesbox,.nobox{border-radius:18px;padding:22px}
+.yesbox{background:#e8f7ef;border:1px solid #b5e3cb}.nobox{background:#fde9e9;border:1px solid #f1b9b9}
+.yesbox h3,.nobox h3{font-size:1.1rem;margin-bottom:8px}
+.yesbox ul,.nobox ul{margin:0;padding-left:20px;font-size:.95rem}.yesbox li,.nobox li{margin:5px 0}
+/* FAQ */
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin:10px 0}
+summary{cursor:pointer;font-weight:700;color:var(--ink);list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:#9a7300;font-size:1.4rem;line-height:1}
+details[open] summary:after{content:"–"}
+details p{margin:10px 0 0;color:var(--gray)}
+.final{text-align:center;position:relative;overflow:hidden}
+.final h2{color:#fff;font-size:clamp(1.9rem,5vw,3rem)}.final h2 span{color:var(--gold)}
+footer{background:#0c0e13;color:#8d94a5;text-align:center;padding:30px 20px;font-size:.82rem}
+.sticky{position:fixed;left:0;right:0;bottom:0;background:var(--ink);padding:10px 14px;display:none;z-index:9;box-shadow:0 -6px 20px rgba(0,0,0,.3)}
+.sticky .btn{padding:13px 18px;font-size:1rem;box-shadow:none;display:block}
+/* reveal */
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .6s,transform .6s}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}.notif,.btn.pulse{animation:none}}
+@media(max-width:820px){
+ .hero .wrap,.split,.sim,.vs,.two{grid-template-columns:1fr}
+ .photo{margin-bottom:26px}.notif{left:8px;bottom:-26px}.notif.n2{right:8px;top:8px}
+ .split .img{order:-1}.split .img img{max-height:380px}
+ .guar{flex-direction:column;text-align:center}
+ .sticky{display:block}body{padding-bottom:72px}section{padding:50px 0}
+ .cmp{font-size:.86rem}
+}
+</style></head><body>
+<script>
+/* >>> EDITE AQUI: link do seu checkout (Hotmart, Kiwify, Eduzz, Mercado Pago...) e seu WhatsApp <<< */
+var CHECKOUT="#comprar", WHATSAPP="https://wa.me/55DDDNUMERO";
+document.documentElement.classList.add("js");
+</script>
+
+<div class="topbar">👷 Neste exato momento, alguém da sua cidade pode estar procurando um gesseiro no Google. Quem ele vai encontrar?</div>
+
+<!-- HERO -->
+<header class="hero"><div class="wrap">
+<div>
+<span class="tag">Ebook para gesseiros</span>
+<h1>Seu cliente já procura gesseiro na internet. <span>Ele vai encontrar você… ou o seu concorrente?</span></h1>
+<p>O passo a passo completo para o gesseiro <b>aparecer no Google, no Instagram e no WhatsApp</b>, passar confiança e transformar contato em obra fechada — sem depender só de indicação.</p>
+<p style="margin:26px 0 0"><a class="btn pulse" data-buy href="#comprar">SIM, EU QUERO SER ENCONTRADO</a></p>
+<div class="chips"><span>PDF com 61 páginas</span><span>Acesso imediato</span><span>Garantia de 7 dias</span><span>Leia no celular</span></div>
+</div>
+<div class="photo">
+<img src="gesseiro-placa.jpg" alt="Gesseiro rebocando parede com a mensagem: seu cliente está na internet" width="1197" height="876">
+<div class="notif n2"><b><i></i> WhatsApp</b>“Vi suas obras no Instagram. Faz sanca com LED?”<small>exemplo ilustrativo</small></div>
+<div class="notif"><b><i></i> Nova mensagem</b>“Boa tarde! Achei você no Google. Pode passar aqui amanhã pra fazer o orçamento?”<small>exemplo ilustrativo</small></div>
+</div>
+</div></header>
+
+<div class="strip"><div class="wrap">
+<div><b>🔎 Google</b><span>onde o cliente pesquisa antes de ligar</span></div>
+<div><b>📸 Instagram</b><span>onde ele confere seu trabalho</span></div>
+<div><b>💬 WhatsApp</b><span>onde ele pede o orçamento</span></div>
+<div><b>⭐ Avaliações</b><span>onde ele decide em quem confiar</span></div>
+</div></div>
+
+<!-- TESTE -->
+<section class="dark"><div class="wrap center">
+<span class="kick">Faça o teste de 10 segundos</span>
+<h2>Descubra agora o que o seu cliente vê quando procura por você</h2>
+<p class="lead">Digite a sua cidade e veja o que aparece no Google quando alguém procura “gesseiro”. Quem aparece primeiro é quem está recebendo as ligações.</p>
+<div class="test">
+<input id="cidade" type="text" placeholder="Digite sua cidade. Ex.: Campinas" autocomplete="off">
+<br><button class="btn" id="btnTeste" type="button">VER O QUE O CLIENTE VÊ</button>
+<p>Abre uma pesquisa normal no Google em outra aba. Nós não guardamos nada do que você digita.</p>
+<p><b style="color:#fff">Pergunta:</b> você apareceu? Tem fotos, avaliações e botão de WhatsApp? Se não, <b style="color:var(--gold)">está perdendo clientes todo dia</b> para quem tem.</p>
+</div>
+</div></section>
+
+<!-- COMPARACAO -->
+<section class="cream"><div class="wrap">
+<div class="center"><span class="kick">Mesmo serviço. Mesma qualidade.</span>
+<h2>A única diferença entre estes dois gesseiros é a internet</h2>
+<p class="lead">Os dois fazem trabalho bom. Um é encontrado, o outro depende de alguém lembrar dele. Veja como fica a rotina de cada um:</p></div>
+<div class="vs">
+ <div class="side bad rv">
+  <h3>Gesseiro A — só indicação</h3><div class="sub">Trabalha bem, mas ninguém o encontra</div>
+  <div class="pic"><img src="gesseiro-forro.jpg" alt="Gesseiro A" loading="lazy"><span class="stamp">INVISÍVEL</span></div>
+  <div class="msgs"><div class="empty">📵<br>Nenhuma mensagem nova esta semana</div></div>
+  <div><b>Agenda do mês</b></div><div class="cal" id="calA"></div>
+  <ul class="list">
+   <li>Não aparece no Google</li><li>Instagram sem fotos de obra (ou nenhum)</li><li>Zero avaliações para o cliente conferir</li><li>Demora a responder ou nem tem WhatsApp organizado</li><li>Fica esperando alguém indicar</li>
+  </ul>
+ </div>
+ <div class="side good rv">
+  <h3>Gesseiro B — presente na internet</h3><div class="sub">Mesmo serviço, só que ele é visto</div>
+  <div class="pic"><img src="gesseiro-forro.jpg" alt="Gesseiro B" loading="lazy"><span class="stamp">ENCONTRADO</span></div>
+  <div class="msgs">
+   <div class="bub"><small>Cliente · Google</small>Vi seu perfil com 20 avaliações. Pode orçar um forro com sanca?</div>
+   <div class="bub"><small>Cliente · Instagram</small>Amei o antes e depois! Atende no meu bairro?</div>
+   <div class="bub"><small>Cliente · Indicação online</small>Me indicaram você no grupo do bairro. Qual o prazo?</div>
+  </div>
+  <div><b>Agenda do mês</b></div><div class="cal" id="calB"></div>
+  <ul class="list">
+   <li>Aparece no mapa do Google com avaliações</li><li>Instagram com portfólio e antes/depois</li><li>WhatsApp organizado e resposta rápida</li><li>Cliente chega já confiando</li><li>Escolhe as melhores obras e cobra melhor</li>
+  </ul>
+ </div>
+</div>
+<div class="big-claim rv">Enquanto você pensa se vale a pena, o Gesseiro B <span>já recebeu pedidos de orçamento só nesta semana</span>. E quem chamou ele não chamou você.</div>
+<p class="fine center">Cenário ilustrativo para mostrar o efeito de estar presente na internet. Os resultados reais variam conforme cidade, preço, qualidade do serviço e constância.</p>
+</div></section>
+
+<!-- POR QUE FUNCIONA -->
+<section><div class="wrap">
+<div class="center"><span class="kick">Lógica simples, sem enrolação</span>
+<h2>Por que a internet funciona para o gesseiro</h2>
+<p class="lead">Você não precisa “acreditar” em internet. Basta olhar como você mesmo compra e contrata.</p></div>
+<div class="grid">
+<div class="card rv"><div class="ic">📱</div><h3>1. Você mesmo pesquisa antes de contratar</h3><p>Quando precisa de um médico, uma loja ou um mecânico, você olha o Google e as avaliações. O dono da casa faz o mesmo na hora de escolher um gesseiro.</p></div>
+<div class="card rv"><div class="ic">🎯</div><h3>2. Quem pesquisa já quer contratar</h3><p>Ninguém digita “gesseiro + cidade” por curiosidade. É uma pessoa com obra, dinheiro e pressa. É o cliente mais quente que existe.</p></div>
+<div class="card rv"><div class="ic">📸</div><h3>3. O seu serviço é visual</h3><p>Sanca acesa, forro rebaixado e antes e depois são lindos de ver. Poucas profissões têm um resultado tão fácil de mostrar em foto e vídeo.</p></div>
+<div class="card rv"><div class="ic">🗣️</div><h3>4. A indicação mudou de lugar</h3><p>A conversa “conhece algum gesseiro?” agora acontece em grupo de bairro, Instagram e WhatsApp. Quem está lá, é lembrado. Quem não está, não.</p></div>
+<div class="card rv"><div class="ic">🕐</div><h3>5. Trabalha enquanto você trabalha</h3><p>Seu perfil e suas fotos ficam “abertos” 24h. Você está em obra e, no celular, alguém está vendo seu trabalho e pedindo orçamento.</p></div>
+<div class="card rv"><div class="ic">💰</div><h3>6. Quase tudo começa de graça</h3><p>Google, WhatsApp Business, Instagram e grupos não custam nada. O que falta não é dinheiro: é saber o caminho. É isso que o ebook entrega.</p></div>
+</div>
+<div class="big-claim rv" style="margin-top:34px">Indicação é <span>1 pessoa</span> falando de você. Internet é <span>a cidade inteira</span> podendo te encontrar.</div>
+</div></section>
+
+<!-- SIMULADOR -->
+<section class="cream"><div class="wrap">
+<div class="center"><span class="kick">Faça a conta com os seus números</span>
+<h2>Quanto vale ser encontrado?</h2>
+<p class="lead">Mexa nos controles e veja, com a sua realidade, o que mais alguns contatos por mês representam em dinheiro.</p></div>
+<div class="sim">
+ <div class="inputs">
+  <label>Contatos novos por mês pela internet <span id="vC"></span></label><input id="rC" type="range" min="2" max="60" value="12">
+  <label>De cada 100 orçamentos, quantas obras você fecha? <span id="vP"></span></label><input id="rP" type="range" min="5" max="70" value="25">
+  <label>Valor médio de uma obra (R$)</label><input id="nT" type="number" min="200" step="100" value="2000">
+  <p class="fine">Valores iniciais são só exemplo. Troque pelos seus. O ebook ensina a aumentar cada um destes três números.</p>
+ </div>
+ <div class="out">
+  <small>Obras novas por mês</small><div class="v" id="oObras">3</div>
+  <small>Faturamento extra por mês</small><div class="v" id="oMes">R$ 6.000</div>
+  <small>Em 12 meses</small><div class="v s" id="oAno">R$ 72.000</div>
+  <small>O ebook custa R$ 97. Isso é só</small><div class="v s" id="oPay">1,6% de uma obra</div>
+ </div>
+</div>
+<p class="center lead" style="margin-top:22px">Cada mês que passa sem aparecer na internet é um mês em que esse dinheiro vai para o concorrente que foi encontrado.</p>
+</div></section>
+
+<!-- DOR + FOTO -->
+<section><div class="wrap split">
+<div class="img rv"><img src="gesseiro-forro.jpg" alt="Gesseiro instalando forro com parafusadeira" loading="lazy"></div>
+<div>
+<span class="kick">Isso é com você</span>
+<h2>Você já sabe fazer o serviço. O que falta é ser visto.</h2>
+<p class="lead">Seu trabalho é bom. Seu problema não é a qualidade, é a visibilidade. Você se reconhece em algum destes pontos?</p>
+<ul class="pain">
+<li>Só trabalha quando alguém lembra de te indicar</li>
+<li>Meses cheios de obra e meses com a agenda vazia</li>
+<li>Vê concorrente com serviço pior pegando as melhores obras</li>
+<li>Passa orçamento, o cliente some e você não sabe o que fazer</li>
+<li>Já postou nas redes e ninguém pediu orçamento</li>
+<li>Aceita preço baixo porque tem medo de ficar sem obra</li>
+</ul>
+<p><b>Se marcou pelo menos um, este ebook é para você.</b> Ele foi escrito para o gesseiro que quer trocar “espero aparecer serviço” por “o serviço vem até mim”.</p>
+<p><a class="btn" data-buy href="#comprar">QUERO MUDAR ISSO</a></p>
+</div>
+</div></section>
+
+<!-- OBJECOES -->
+<section class="dark"><div class="wrap">
+<div class="center"><span class="kick">Eu sei o que você está pensando</span>
+<h2>E eu respondo com sinceridade</h2>
+<p class="lead">É normal desconfiar. Aqui estão as dúvidas que todo gesseiro tem antes de começar.</p></div>
+<div class="obj">
+<div class="o rv"><div class="q">Internet não funciona para gesseiro</div><div class="a">Funciona para quem é <b>encontrado</b>. Se o cliente pesquisa e você não aparece, parece que “não funciona”. O problema é não estar lá. Faça o teste de cima e veja.</div></div>
+<div class="o rv"><div class="q">Meu serviço é de indicação, sempre foi</div><div class="a">E continua sendo. A internet <b>multiplica</b> a indicação: cliente satisfeito deixa avaliação, posta, marca, indica. Você continua com o que funciona e ganha mais portas.</div></div>
+<div class="o rv"><div class="q">Eu não entendo nada de internet</div><div class="a">Não precisa. O ebook é passo a passo, com <b>linguagem simples</b> e mensagens prontas para copiar e colar. Se você usa WhatsApp, já sabe o básico.</div></div>
+<div class="o rv"><div class="q">Não tenho tempo, estou sempre em obra</div><div class="a">O plano de 30 dias foi feito para quem trabalha. A rotina semanal leva <b>cerca de 30 a 40 minutos por dia</b> no começo e menos depois. Tire as fotos <i>durante</i> a obra, que já é meio caminho.</div></div>
+<div class="o rv"><div class="q">Não tenho dinheiro para anúncio</div><div class="a">Você não precisa. Google, WhatsApp, Instagram e grupos são <b>gratuitos</b>. Anúncio é opcional, e o ebook mostra como começar com muito pouco só quando você quiser.</div></div>
+<div class="o rv"><div class="q">Já tentei postar e não deu em nada</div><div class="a">Postar sem estratégia é como pendurar placa em rua vazia. O ebook mostra <b>o que postar, onde, como e como transformar em orçamento</b>, com modelos prontos.</div></div>
+<div class="o rv"><div class="q">Tenho vergonha de aparecer em vídeo</div><div class="a">Não precisa mostrar o rosto. O que vende é <b>a obra</b>: antes e depois, sanca acesa, acabamento. Dá para fazer tudo só filmando o serviço.</div></div>
+<div class="o rv"><div class="q">Moro em cidade pequena</div><div class="a">Em cidade menor a concorrência na internet costuma ser <b>menor</b>, então fica mais fácil aparecer primeiro. E todo mundo se conhece, o que ajuda nas avaliações e indicações.</div></div>
+<div class="o rv"><div class="q">Será que não é golpe?</div><div class="a">A compra é feita numa plataforma de pagamento conhecida, e você tem <b>7 dias de garantia</b>. Leia, e se não gostar, pede o dinheiro de volta.</div></div>
+<div class="o rv"><div class="q">R$ 97 é muito para mim agora</div><div class="a">São <b>R$ 3,23 por dia</b> durante os 30 dias do plano. Uma única obra a mais paga o ebook várias vezes. E tem garantia: o risco é zero.</div></div>
+<div class="o rv"><div class="q">Vou pensar e comprar depois</div><div class="a">Cada semana de espera é uma semana em que o cliente chama quem apareceu primeiro. <b>O custo de esperar costuma ser maior que o de começar.</b></div></div>
+<div class="o rv"><div class="q">E se não der resultado?</div><div class="a">Ninguém pode prometer resultado sem saber como você vai aplicar. O que posso garantir: <b>método claro</b> e a garantia de 7 dias para você testar sem risco.</div></div>
+</div>
+<p class="center" style="margin-top:34px"><a class="btn" data-buy href="#comprar">CHEGA DE ESPERAR, QUERO COMEÇAR</a></p>
+</div></section>
+
+<!-- PASSOS -->
+<section><div class="wrap">
+<div class="center"><span class="kick">Como funciona</span><h2>Do zero ao cliente fechado em 4 etapas</h2>
+<p class="lead">Você segue um plano de 30 dias, com uma tarefa pequena por dia.</p></div>
+<div class="steps">
+<div class="st rv"><b>SEMANA 1</b><h3>Arrumar a casa</h3><p>Posicionamento, logo, perfil do Google, WhatsApp Business e Instagram prontos.</p></div>
+<div class="st rv"><b>SEMANA 2</b><h3>Mostrar o trabalho</h3><p>Portfólio, primeiros reels, grupos do bairro e página simples.</p></div>
+<div class="st rv"><b>SEMANA 3</b><h3>Ir atrás de cliente</h3><p>Parcerias, indicações, orçamento profissional e pedidos de avaliação.</p></div>
+<div class="st rv"><b>SEMANA 4</b><h3>Acelerar e medir</h3><p>Primeiro anúncio opcional, follow-up e análise dos números.</p></div>
+</div></div></section>
+
+<!-- CONTEUDO -->
+<section class="cream"><div class="wrap">
+<div class="center"><span class="kick">O que tem dentro</span><h2>15 capítulos + bônus, tudo prático</h2>
+<p class="lead">Sem teoria. Cada capítulo termina com um checklist para você aplicar na mesma hora.</p></div>
+<ol class="mods">
+<li><b>A virada de chave</b><span>Como o cliente procura hoje e quanto vale cada obra</span></li>
+<li><b>Posicionamento</b><span>Quem atender, seu diferencial e sua frase de apresentação</span></li>
+<li><b>Marca profissional simples</b><span>Nome, logo e cores com Canva</span></li>
+<li><b>Portfólio que vende</b><span>Fotos e vídeos de obra com o celular</span></li>
+<li><b>Google Meu Negócio</b><span>Apareça em “gesseiro perto de mim”</span></li>
+<li><b>WhatsApp Business</b><span>Catálogo, respostas rápidas e etiquetas</span></li>
+<li><b>Instagram que gera orçamento</b><span>30 ideias de posts e roteiro de reels</span></li>
+<li><b>Facebook e plataformas</b><span>Grupos locais, GetNinjas, OLX e outros</span></li>
+<li><b>Página de vendas simples</b><span>Site de uma página que converte</span></li>
+<li><b>Anúncios pagos</b><span>Meta e Google com poucos reais por dia</span></li>
+<li><b>Avaliações e indicações</b><span>Sistema para gerar prova social sempre</span></li>
+<li><b>Atendimento e fechamento</b><span>Scripts, visita, orçamento e objeções</span></li>
+<li><b>Parcerias</b><span>Arquitetos, lojas, construtoras e imobiliárias</span></li>
+<li><b>Plano de 30 dias</b><span>Checklist dia a dia para executar</span></li>
+<li><b>Métricas e erros comuns</b><span>Saiba de onde vem seu dinheiro</span></li>
+</ol>
+<h2 class="center" style="margin-top:50px;font-size:1.8rem">Bônus que economizam seu tempo</h2>
+<div class="grid">
+<div class="card"><div class="ic">✍️</div><h3>20 legendas prontas</h3><p>Troque a cidade e poste.</p></div>
+<div class="card"><div class="ic">💬</div><h3>Mensagens de WhatsApp</h3><p>Do primeiro contato ao pós-venda, para copiar e colar.</p></div>
+<div class="card"><div class="ic">🧾</div><h3>Modelo de orçamento</h3><p>Profissional, com tudo que o cliente espera ver.</p></div>
+<div class="card"><div class="ic">📄</div><h3>Contrato simples</h3><p>Proteja você e o cliente.</p></div>
+<div class="card"><div class="ic">❓</div><h3>FAQ do cliente</h3><p>Como responder as dúvidas mais comuns.</p></div>
+<div class="card"><div class="ic">🤝</div><h3>Scripts de parceria</h3><p>Mensagens para arquitetos e lojas de material.</p></div>
+</div>
+</div></section>
+
+<!-- COMPARATIVO -->
+<section><div class="wrap">
+<div class="center"><span class="kick">Pense nisso</span><h2>Quanto custa continuar do jeito que está?</h2></div>
+<table class="cmp">
+<tr><th></th><th>Continuar como está</th><th>Aplicar o método</th></tr>
+<tr><td>Como o cliente te acha</td><td class="no">Só se alguém lembrar de você</td><td class="yes">Google, Instagram, grupos e indicações</td></tr>
+<tr><td>Confiança do cliente</td><td class="no">Precisa “acreditar” na sua palavra</td><td class="yes">Vê fotos, vídeos e avaliações antes</td></tr>
+<tr><td>Agenda</td><td class="no">Sobe e desce, imprevisível</td><td class="yes">Mais constante e você escolhe as obras</td></tr>
+<tr><td>Preço</td><td class="no">Briga por centavos</td><td class="yes">Cliente vê valor e paga melhor</td></tr>
+<tr><td>Investimento</td><td class="no">R$ 0… e continua dependente da sorte</td><td class="yes">R$ 97 uma vez</td></tr>
+</table>
+</div></section>
+
+<!-- PRECO -->
+<section class="dark" id="comprar"><div class="wrap">
+<div class="center"><span class="kick">Comece hoje</span><h2>Garanta seu ebook agora</h2>
+<p class="lead">Um investimento menor do que o lucro de uma pequena obra. Com garantia, para você testar sem risco.</p></div>
+<div class="price">
+<div class="old">De R$ 197</div>
+<div>por apenas</div>
+<div class="big">R$ 97</div>
+<div class="per">ou seja, R$ 3,23 por dia no plano de 30 dias</div>
+<div style="font-size:.9rem;color:var(--gray)">pagamento único • acesso imediato</div>
+<ul>
+<li>Ebook completo em PDF (61 páginas)</li>
+<li>15 capítulos passo a passo</li>
+<li>Plano de 30 dias com checklist diário</li>
+<li>Mais de 60 modelos de mensagens e legendas</li>
+<li>Modelos de orçamento e contrato</li>
+<li>Leia no celular, tablet ou computador</li>
+</ul>
+<a class="btn pulse" data-buy href="#comprar">QUERO COMEÇAR AGORA</a>
+<div class="secure">🔒 Pagamento seguro pela plataforma de checkout</div>
+</div>
+<div class="guar" style="max-width:740px;margin:28px auto 0"><div class="sel">🛡️</div><div><b>Garantia incondicional de 7 dias</b><br>Leia, aplique e, se por qualquer motivo achar que não é para você, peça o reembolso dentro de 7 dias após a compra. Sem pergunta chata e sem burocracia. <b>O risco é todo nosso.</b></div></div>
+</div></section>
+
+<!-- PARA QUEM -->
+<section><div class="wrap">
+<div class="center"><span class="kick">Seja sincero consigo</span><h2>Este ebook é para você?</h2></div>
+<div class="two">
+<div class="yesbox"><h3>✔ É para você se…</h3><ul>
+<li>É gesseiro autônomo ou tem pequena equipe</li><li>Quer parar de depender só de indicação</li><li>Aceita dedicar um pouco de tempo por dia</li><li>Quer aprender um caminho claro, sem enrolação</li><li>Quer ser mais bem pago e escolher as obras</li></ul></div>
+<div class="nobox"><h3>✕ NÃO é para você se…</h3><ul>
+<li>Espera dinheiro sem fazer nada</li><li>Não vai nem tirar fotos das próprias obras</li><li>Quer promessa de ganho garantido</li><li>Não pretende melhorar o atendimento ao cliente</li><li>Prefere esperar o serviço cair do céu</li></ul></div>
+</div>
+<p class="fine center" style="margin-top:18px">Este ebook é um método prático, não uma promessa de ganho. Resultados dependem da sua região, qualidade do serviço, preço e constância.</p>
+</div></section>
+
+<!-- FAQ -->
+<section class="cream"><div class="wrap" style="max-width:800px">
+<h2 class="center">Perguntas frequentes</h2>
+<details><summary>Como recebo o ebook?</summary><p>Logo após a confirmação do pagamento você recebe o acesso para baixar o PDF.</p></details>
+<details><summary>É vídeo-aula ou PDF?</summary><p>É um ebook em PDF, com 61 páginas, ilustrado e fácil de ler no celular. Você pode ler, voltar e consultar os modelos quando quiser.</p></details>
+<details><summary>Quanto tempo leva para ver resultado?</summary><p>Depende de cada um. Coisas como o perfil no Google, WhatsApp organizado e grupos do bairro podem gerar contatos em semanas. Já a construção de avaliações e de portfólio é gradual. Não prometemos prazo, e sim o caminho.</p></details>
+<details><summary>Preciso ter CNPJ ou empresa aberta?</summary><p>Não para começar. O ebook também explica o básico sobre se formalizar, para quando você quiser atender empresas e emitir nota.</p></details>
+<details><summary>Meu celular é simples, serve?</summary><p>Serve. As fotos e vídeos que o ebook ensina são feitos com o celular que você já tem.</p></details>
+<details><summary>Preciso gastar com anúncios?</summary><p>Não. A maior parte é gratuita. O capítulo de anúncios é opcional para quando você quiser acelerar.</p></details>
+<details><summary>Funciona para quem tem ajudante ou equipe?</summary><p>Sim. O método vale para o gesseiro sozinho e para quem lidera uma pequena equipe.</p></details>
+<details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia. É só pedir o reembolso.</p></details>
+<details><summary>Quais as formas de pagamento?</summary><p>As oferecidas pela plataforma de pagamento no momento da compra (como Pix e cartão, conforme disponível).</p></details>
+</div></section>
+
+<!-- FINAL -->
+<section class="dark final"><div class="wrap">
+<img src="gesseiro-placa.jpg" alt="" style="max-width:440px;margin:0 auto 26px;border-radius:18px;border:4px solid var(--gold)" loading="lazy">
+<h2>Seu cliente está na internet.<br><span>Vai deixar ele chamar outro?</span></h2>
+<p class="lead" style="margin:16px auto 28px">Hoje você pode dar o primeiro passo. Em 30 dias, seu perfil, seu WhatsApp e seu portfólio estarão trabalhando por você.</p>
+<a class="btn pulse" data-buy href="#comprar">QUERO O EBOOK POR R$ 97</a>
+<p class="lead" style="margin:22px auto 0;font-size:.95rem">Ficou com dúvida? <a data-wa href="#" style="color:var(--gold);font-weight:700">Fale com a gente no WhatsApp</a></p>
+</div></section>
+
+<footer>© Todos os direitos reservados. Material educativo; os resultados variam conforme a aplicação, a região e o mercado de cada profissional. Os exemplos e simulações desta página são ilustrativos e não representam garantia de ganho.</footer>
+<div class="sticky"><a class="btn" data-buy href="#comprar">Quero o ebook • R$ 97</a></div>
+
+<script>
+(function(){
+ document.querySelectorAll("[data-buy]").forEach(function(a){a.href=CHECKOUT});
+ document.querySelectorAll("[data-wa]").forEach(function(a){a.href=WHATSAPP});
+ // calendarios
+ function cal(id,filled){var el=document.getElementById(id),h="";for(var i=0;i<28;i++)h+="<i"+(filled.indexOf(i)>-1?' class="f"':"")+"></i>";el.innerHTML=h}
+ cal("calA",[3,11,19,24]);
+ cal("calB",[0,1,2,3,4,7,8,9,10,11,14,15,16,17,18,21,22,23,24,25]);
+ // reveal
+ var els=document.querySelectorAll(".rv");
+ if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12});els.forEach(function(e){io.observe(e)})}
+ else els.forEach(function(e){e.classList.add("in")});
+ setTimeout(function(){els.forEach(function(e){e.classList.add("in")})},4000);
+ // teste google
+ function teste(){var c=document.getElementById("cidade").value.trim();window.open("https://www.google.com/search?q="+encodeURIComponent("gesseiro "+c),"_blank","noopener")}
+ document.getElementById("btnTeste").onclick=teste;
+ document.getElementById("cidade").addEventListener("keydown",function(e){if(e.key==="Enter")teste()});
+ // simulador
+ var rC=document.getElementById("rC"),rP=document.getElementById("rP"),nT=document.getElementById("nT");
+ function brl(n){return "R$ "+Math.round(n).toLocaleString("pt-BR")}
+ function calc(){
+  var c=+rC.value,p=+rP.value/100,t=Math.max(+nT.value||0,0);
+  var obras=c*p,mes=obras*t;
+  document.getElementById("vC").textContent=c;document.getElementById("vP").textContent=rP.value+" de 100";
+  document.getElementById("oObras").textContent=obras.toLocaleString("pt-BR",{maximumFractionDigits:1});
+  document.getElementById("oMes").textContent=brl(mes);
+  document.getElementById("oAno").textContent=brl(mes*12);
+  var pc=t>0?97/t*100:0;
+  document.getElementById("oPay").textContent=(pc>=100?"mais que uma obra":pc.toLocaleString("pt-BR",{maximumFractionDigits:1})+"% de uma obra");
+ }
+ [rC,rP,nT].forEach(function(e){e.addEventListener("input",calc)});calc();
+})();
+</script>
+</body></html>
